@@ -39,3 +39,14 @@ https://www.microsoft.com/en-us/download/details.aspx?id=54259
 ![](https://neptunet.fr/wp-content/uploads/2023/05/MDT-60.png)
 ![](https://neptunet.fr/wp-content/uploads/2023/05/MDT-61.png)
 ![](https://neptunet.fr/wp-content/uploads/2023/05/MDT-62.png)
+
+## Image Windows 11
+![](https://neptunet.fr/wp-content/uploads/2023/05/MDT-63.png)
+![](https://neptunet.fr/wp-content/uploads/2023/05/MDT-64.png)
+![](https://neptunet.fr/wp-content/uploads/2023/05/MDT-65.png)
+![](https://neptunet.fr/wp-content/uploads/2023/05/MDT-66.png)
+![](https://neptunet.fr/wp-content/uploads/2023/05/MDT-67.png)
+![](https://neptunet.fr/wp-content/uploads/2023/05/MDT-68.png)
+![](https://neptunet.fr/wp-content/uploads/2023/05/MDT-69.png)
+![](https://neptunet.fr/wp-content/uploads/2023/05/MDT-70.png)
+![](https://neptunet.fr/wp-content/uploads/2023/05/MDT-71.png)
