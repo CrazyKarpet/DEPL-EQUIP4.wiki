@@ -1,7 +1,8 @@
 # Documentation
 
 ## Cachier des charges
-
+Le poc peut faire office de cachier des charges
+![WhatsApp Image 2024-01-08 at 09 15 09](https://github.com/CrazyKarpet/DEPL-EQUIP4/assets/47849716/4ad3c5be-9068-4e2f-ac19-f51a2fb5117a)
 
 
 
