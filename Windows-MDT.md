@@ -13,6 +13,7 @@ https://www.microsoft.com/en-us/download/details.aspx?id=54259
 #### Configuratuon MDT
 ![](https://neptunet.fr/wp-content/uploads/2023/05/MDT-47.png)
 ![](https://neptunet.fr/wp-content/uploads/2023/05/MDT-48.png)
-![](https://neptunet.fr/wp-content/uploads/2023/05/MDT-49.png)
-![](https://neptunet.fr/wp-content/uploads/2023/05/MDT-49.png)
-![](https://neptunet.fr/wp-content/uploads/2023/05/MDT-49.png)
+![](https://neptunet.fr/wp-content/uploads/2023/05/MDT-50.png)
+![](https://neptunet.fr/wp-content/uploads/2023/05/MDT-51.png)
+![](https://neptunet.fr/wp-content/uploads/2023/05/MDT-52.png)
+![](https://neptunet.fr/wp-content/uploads/2023/05/MDT-53.png)
