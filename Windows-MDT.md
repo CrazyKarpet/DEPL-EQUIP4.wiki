@@ -4,6 +4,19 @@
 2. Role ADDS, DHCP, DNS 
 ## DEPLOY-1
 1. IP 10.10.10.10
+### WDS
+![](https://neptunet.fr/wp-content/uploads/2023/05/MDT-7.png)
+![](https://neptunet.fr/wp-content/uploads/2023/05/MDT-8.png)
+![](https://neptunet.fr/wp-content/uploads/2023/05/MDT-9.png)
+![](https://neptunet.fr/wp-content/uploads/2023/05/MDT-10.png)
+![](https://neptunet.fr/wp-content/uploads/2023/05/MDT-11.png)
+![](https://neptunet.fr/wp-content/uploads/2023/05/MDT-12.png)
+![](https://neptunet.fr/wp-content/uploads/2023/05/MDT-13.png)
+![](https://neptunet.fr/wp-content/uploads/2023/05/MDT-14.png)
+![](https://neptunet.fr/wp-content/uploads/2023/05/MDT-15.png)
+![](https://neptunet.fr/wp-content/uploads/2023/05/MDT-16.png)
+![](https://neptunet.fr/wp-content/uploads/2023/05/MDT-17.png)
+![](https://neptunet.fr/wp-content/uploads/2023/05/MDT-18.png)
 ### ADK
 l'installation de ADK es un pré-requis pour que cela marche.
 https://learn.microsoft.com/fr-fr/windows-hardware/get-started/adk-install
